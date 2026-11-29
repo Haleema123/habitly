@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "182801944052",
+    "project_id": "habitly-haleema-app",
+    "storage_bucket": "habitly-haleema-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:182801944052:android:364ac19bddfee5947dbda1",
+        "android_client_info": {
+          "package_name": "com.haleemasaud.habitly"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDsDOYXmQfXBobkGIrNmMfGULCeo5T8-uQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
